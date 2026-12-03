@@ -94,6 +94,8 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '有效期至': '试剂配制样例3',
   '负责人': '试剂配制样例3',
   '附注': '试剂配制样例3'}],
+    # 试剂批次对照单：无示例数据，全部由交接原表导入产生。
+    "reagent_check": [],
     "sample": [{'id': 1,
   'status': '草稿',
   'pending': True,

@@ -14,6 +14,8 @@ export type ModuleMeta = {
   entity: string
   desc: string
   fields: string[]
+  // 登记表单可只暴露部分字段（如溶液标定只填领用编号，溯源字段由后端回填）。
+  createFields?: string[]
   statuses: string[]
   actions: string[]
   actionTargets: Record<string, string>
